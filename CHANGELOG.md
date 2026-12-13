@@ -15,11 +15,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Each 2027 DPWH project shows its official DPWH proposal code, checked against the DPWH Transparency Portal.
 - The Transparency page shows the headline figures and links to it.
 - A contents list on the Transparency and National projects pages. On large screens it stays beside the page and shows which section you are reading.
+- A section on the home page introducing [Visit Catarman](https://visit.bettercatarman.org), the sister travel guide to Catarman, with links to its places, festivals, food and trip-planning pages.
+- A thin navy banner at the very top of every page linking to Visit Catarman.
 
 ### Changed
 
 - A less crowded header: Services, Barangays, Statistics, Government, Transparency and About the Data stay in the bar, and Advisories, Schools and health facilities, FAQ and Contact move under **More**, which opens when the mouse rests on it. The full menu now fits on screens 1024px wide.
 - Buttons, tabs, dropdowns and checklist items show the hand cursor when the mouse is over them.
+- The Visit Catarman banner and the blue hotline bar now stay at the top of the screen with the header while you scroll.
 
 ## 17 November 2026
 
