@@ -68,7 +68,7 @@ const UPDATED = '15 November 2026'
       <p>Links to other websites, such as government offices and social media pages, take you to sites with their own privacy policies.</p>
     </section>
 
-    <section id="analytics" class="scroll-mt-24 space-y-3">
+    <section id="analytics" class="scroll-mt-36 space-y-3">
       <h2 class="text-2xl font-bold">Visit counting (Google Analytics)</h2>
       <p>
         We would like to know which pages people use, so we can improve the ones that matter most. If, and only if, you tap

@@ -18,9 +18,9 @@ function go(p: number) {
   const table = root.value?.previousElementSibling
   if (!table) return
   const top = table.getBoundingClientRect().top
-  if (top >= 96) return
+  if (top >= 144) return
   const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches
-  window.scrollTo({ top: top + window.scrollY - 96, behavior: smooth ? 'smooth' : 'auto' })
+  window.scrollTo({ top: top + window.scrollY - 144, behavior: smooth ? 'smooth' : 'auto' })
 }
 
 const square = 'size-9 border hover:border-primary hover:bg-transparent disabled:opacity-40'

@@ -116,7 +116,7 @@ const field = 'h-auto bg-background px-3.5 py-2.5 text-base shadow-none field-si
       </div>
     </form>
 
-    <aside class="space-y-5 lg:sticky lg:top-24 lg:self-start">
+    <aside class="space-y-5 lg:sticky lg:top-36 lg:self-start">
       <div class="border p-5">
         <h2 class="text-xs font-bold uppercase tracking-wider text-primary">{{ t('What helps most') }}</h2>
         <ul class="mt-3 space-y-2.5 text-sm">

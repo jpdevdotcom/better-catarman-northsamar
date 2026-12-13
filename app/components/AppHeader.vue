@@ -48,8 +48,12 @@ const link = '-mb-px flex items-center whitespace-nowrap border-b-2 border-trans
 </script>
 
 <template>
+  <!-- The Visit Catarman banner, the hotline bar and the header stay on screen together while the page scrolls.
+       Together they are 133px tall: sticky side panels use top-36 and anchors scroll-mt-36 to clear them. -->
+  <div class="sticky top-0 z-40 print:hidden">
+  <VisitCatarmanBanner />
   <!-- Hotline bar: one label, four numbers, tap to call. Scrolls sideways on narrow screens. -->
-  <div class="bg-primary text-primary-foreground print:hidden">
+  <div class="bg-primary text-primary-foreground">
     <div class="container-page flex h-9 items-center gap-3 text-[13px] sm:gap-5">
       <span class="flex shrink-0 items-center gap-2 font-semibold">
         <Phone class="size-3.5" aria-hidden="true" /> <span class="hidden sm:inline">{{ t('Hotlines') }}</span>
@@ -69,7 +73,7 @@ const link = '-mb-px flex items-center whitespace-nowrap border-b-2 border-trans
     </div>
   </div>
 
-  <header class="sticky top-0 z-40 border-b bg-background print:hidden">
+  <header class="border-b bg-background">
     <div class="container-page flex h-16 items-center justify-between gap-4">
       <AppLogo />
 
@@ -146,4 +150,5 @@ const link = '-mb-px flex items-center whitespace-nowrap border-b-2 border-trans
       </div>
     </div>
   </header>
+  </div>
 </template>

@@ -47,7 +47,7 @@ function contactRows(o: Official) {
 
   <div class="container-page space-y-16 py-12">
     <!-- Executive -->
-    <section id="executive" class="scroll-mt-24">
+    <section id="executive" class="scroll-mt-36">
       <SectionHeading title="Executive branch" description="The officials who lead the municipal government." />
 
       <div class="grid gap-4 md:grid-cols-2">
@@ -92,7 +92,7 @@ function contactRows(o: Official) {
     </section>
 
     <!-- Legislative -->
-    <section id="legislative" class="scroll-mt-24">
+    <section id="legislative" class="scroll-mt-36">
       <SectionHeading
         title="Sangguniang Bayan members"
         description="The municipal council, which passes ordinances and resolutions. The Vice Mayor presides."
@@ -120,7 +120,7 @@ function contactRows(o: Official) {
     </section>
 
     <!-- Offices -->
-    <section id="offices" class="scroll-mt-24">
+    <section id="offices" class="scroll-mt-36">
       <SectionHeading
         title="Department heads and key offices"
         description="The offices that deliver municipal services, and what each one handles."
@@ -168,7 +168,7 @@ function contactRows(o: Official) {
     </section>
 
     <!-- Barangays -->
-    <section id="barangays" class="scroll-mt-24">
+    <section id="barangays" class="scroll-mt-36">
       <SectionHeading
         :title="`${barangays.length} barangays`"
         description="Each barangay has its own profile with population and location."

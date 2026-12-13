@@ -93,7 +93,7 @@ const tabs = computed(() => [
       </div>
 
       <!-- Map -->
-      <aside class="order-1 lg:sticky lg:top-24 lg:order-2 lg:self-start">
+      <aside class="order-1 lg:sticky lg:top-36 lg:order-2 lg:self-start">
         <div v-if="hasLiveMap" class="h-80 border lg:h-[520px]">
           <SiteMap :points="points" boundaries labels="none" :label="t('Map of schools and health facilities in Catarman')">
             <span />

@@ -86,7 +86,7 @@ const exact = (n: number) => `₱${n.toLocaleString('en-PH', { minimumFractionDi
     </aside>
 
     <div class="min-w-0 space-y-14">
-      <section id="finances" class="scroll-mt-24">
+      <section id="finances" class="scroll-mt-36">
         <SectionHeading :title="`Municipal finances, ${latest.year}`" description="The most recent audited year, from the Commission on Audit’s report." />
         <dl class="grid grid-cols-2 gap-px overflow-hidden border bg-border lg:grid-cols-4">
           <div v-for="f in fields" :key="f.key" class="flex flex-col-reverse gap-1 bg-background p-6">
@@ -113,7 +113,7 @@ const exact = (n: number) => `₱${n.toLocaleString('en-PH', { minimumFractionDi
         </ul>
       </section>
 
-      <section id="by-year" class="scroll-mt-24">
+      <section id="by-year" class="scroll-mt-36">
         <SectionHeading
           :title="`Year by year, ${oldest.year} to ${latest.year}`"
           :description="`${checked.length} of ${financeYears.length} years have been checked against the Commission on Audit’s own reports.`"
@@ -175,7 +175,7 @@ const exact = (n: number) => `₱${n.toLocaleString('en-PH', { minimumFractionDi
         </div>
       </section>
 
-      <section id="national-projects" class="scroll-mt-24">
+      <section id="national-projects" class="scroll-mt-36">
         <SectionHeading
           title="National projects in Catarman"
           description="Projects in Catarman named in the national budget. National agencies pay for them, not the municipal budget above."
@@ -196,7 +196,7 @@ const exact = (n: number) => `₱${n.toLocaleString('en-PH', { minimumFractionDi
         </dl>
       </section>
 
-      <section id="audit" class="scroll-mt-24">
+      <section id="audit" class="scroll-mt-36">
         <SectionHeading
           :title="`What the auditor observed, ${auditSource.year}`"
           description="From the Commission on Audit’s yearly audit of the municipal government."
@@ -298,7 +298,7 @@ const exact = (n: number) => `₱${n.toLocaleString('en-PH', { minimumFractionDi
         </p>
       </section>
 
-      <section id="records" class="scroll-mt-24">
+      <section id="records" class="scroll-mt-36">
         <SectionHeading title="Official records and open data" />
         <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <li v-for="l in transparencyLinks" :key="l.href">

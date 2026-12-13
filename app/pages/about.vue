@@ -66,7 +66,7 @@ const sections = [
 
   <div class="container-page space-y-14 py-12">
     <!-- How to read -->
-    <section id="how-to-read" class="scroll-mt-24 border p-5 sm:p-7">
+    <section id="how-to-read" class="scroll-mt-36 border p-5 sm:p-7">
       <h2 class="text-2xl font-bold">How to read this site</h2>
       <ul class="mt-4 list-disc space-y-2.5 pl-5 marker:text-primary">
         <li v-for="h in howToRead" :key="h">{{ h }}</li>
@@ -74,7 +74,7 @@ const sections = [
     </section>
 
     <!-- Glossary -->
-    <section id="words" class="scroll-mt-24">
+    <section id="words" class="scroll-mt-36">
       <SectionHeading title="Words used here" />
       <dl class="grid border-l border-t sm:grid-cols-2 lg:grid-cols-3">
         <div v-for="g in glossary" :key="g.term" class="border-b border-r p-5">
@@ -85,7 +85,7 @@ const sections = [
     </section>
 
     <!-- Selection rules -->
-    <section id="how-chosen" class="scroll-mt-24">
+    <section id="how-chosen" class="scroll-mt-36">
       <SectionHeading title="How information is chosen" description="The order of preference used for everything on this site." />
       <ol class="divide-y border">
         <li v-for="(r, i) in selectionRules" :key="r.rule" class="flex items-start gap-4 p-5">
@@ -99,7 +99,7 @@ const sections = [
     </section>
 
     <!-- Hand edits -->
-    <section id="changed" class="scroll-mt-24">
+    <section id="changed" class="scroll-mt-36">
       <SectionHeading
         :title="`Changed by hand: ${handEdits.length}`"
         description="Every place where a source was adjusted before being shown here, and why."
@@ -113,7 +113,7 @@ const sections = [
     </section>
 
     <!-- Sources -->
-    <section id="sources" class="scroll-mt-24">
+    <section id="sources" class="scroll-mt-36">
       <SectionHeading title="The sources" :description="`${sources.length} sources, grouped by how closely they relate to Catarman.`" />
       <div class="mb-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <a v-for="g in grouped" :key="g.scope" :href="`#${g.scope}`" class="border p-5 hover:border-primary hover:bg-accent">
@@ -123,7 +123,7 @@ const sections = [
         </a>
       </div>
 
-      <div v-for="g in grouped" :id="g.scope" :key="g.scope" class="mb-8 scroll-mt-24">
+      <div v-for="g in grouped" :id="g.scope" :key="g.scope" class="mb-8 scroll-mt-36">
         <h3 class="text-lg font-bold">{{ g.label }}</h3>
         <p class="mb-3 text-sm text-muted-foreground">{{ g.description }}</p>
         <ul class="divide-y border">
@@ -142,7 +142,7 @@ const sections = [
     </section>
 
     <!-- Services by source -->
-    <section id="services" class="scroll-mt-24">
+    <section id="services" class="scroll-mt-36">
       <SectionHeading title="Every service, by source" description="Which kind of source stands behind each service page." />
       <div class="grid gap-4 lg:grid-cols-3">
         <div v-for="g in serviceGroups" :key="g.title" class="border">
@@ -163,7 +163,7 @@ const sections = [
     </section>
 
     <!-- Gaps -->
-    <section id="gaps" class="scroll-mt-24">
+    <section id="gaps" class="scroll-mt-36">
       <SectionHeading title="What we don’t have yet" description="Information we could not find a source for. It is left blank on the site rather than guessed." />
       <ul class="divide-y border">
         <li v-for="g in gaps" :key="g" class="px-5 py-3.5">{{ g }}</li>
@@ -171,7 +171,7 @@ const sections = [
     </section>
 
     <!-- Notices -->
-    <section id="notices" class="scroll-mt-24">
+    <section id="notices" class="scroll-mt-36">
       <SectionHeading title="Notices" />
       <div class="space-y-4 border p-5 sm:p-7">
         <p v-for="n in notices" :key="n.title">

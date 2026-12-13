@@ -98,7 +98,7 @@ watch(() => route.hash, fromHash)
     </aside>
 
     <div class="min-w-0 space-y-14">
-      <section id="read-first" class="scroll-mt-24">
+      <section id="read-first" class="scroll-mt-36">
         <div class="border-l-4 border-primary bg-muted p-5">
           <h3 class="flex items-center gap-2 font-bold">
             <Scale class="size-4 text-primary" aria-hidden="true" /> Please read this first
@@ -125,7 +125,7 @@ watch(() => route.hash, fromHash)
       </section>
 
       <Tabs v-model="tab" :unmount-on-hide="false" class="gap-0">
-        <div ref="tabsEl" class="scroll-mt-24">
+        <div ref="tabsEl" class="scroll-mt-36">
           <TabsList aria-label="Budgets" class="relative grid h-auto w-full grid-cols-2 gap-0 rounded-none border-b-2 bg-transparent p-0">
             <TabsIndicator
               class="absolute top-0 -bottom-0.5 left-0 w-(--reka-tabs-indicator-size) translate-x-(--reka-tabs-indicator-position) border-b-2 border-primary bg-accent motion-reduce:transition-none"
@@ -145,7 +145,7 @@ watch(() => route.hash, fromHash)
         </div>
 
         <TabsContent value="proposed-2027" class="pt-8">
-          <section id="proposed-2027" class="scroll-mt-24">
+          <section id="proposed-2027" class="scroll-mt-36">
             <p class="mb-6 text-muted-foreground">The President’s proposal (NEP) and the House of Representatives’ version, side by side.</p>
 
             <dl class="grid gap-px overflow-hidden border bg-border md:grid-cols-3">
@@ -291,7 +291,7 @@ watch(() => route.hash, fromHash)
         </TabsContent>
 
         <TabsContent value="enacted" class="pt-8">
-          <section id="enacted" class="scroll-mt-24">
+          <section id="enacted" class="scroll-mt-36">
             <p class="mb-6 text-muted-foreground">The yearly General Appropriations Act, the budget as passed into law. Choose a year to see its projects.</p>
             <ul class="space-y-1.5">
               <li v-for="y in enactedByYear" :key="y.year">

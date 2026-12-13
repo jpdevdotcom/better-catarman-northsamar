@@ -21,12 +21,12 @@ const fmtDate = (iso: string) => {
   <PageHeader title="Advisories" description="Weather, typhoon information, and notices for Catarman." />
 
   <div class="container-page space-y-14 py-12">
-    <section id="weather" class="scroll-mt-24">
+    <section id="weather" class="scroll-mt-36">
       <SectionHeading title="Weather in Catarman" />
       <WeatherPanel />
     </section>
 
-    <section id="typhoon" class="scroll-mt-24">
+    <section id="typhoon" class="scroll-mt-36">
       <SectionHeading
         title="If a typhoon is coming"
         description="PAGASA issues the official bulletins and wind signals. Check them first."
@@ -86,7 +86,7 @@ const fmtDate = (iso: string) => {
       </div>
     </section>
 
-    <section id="prepare" class="scroll-mt-24">
+    <section id="prepare" class="scroll-mt-36">
       <SectionHeading
         title="Get ready before the storm"
         description="General preparedness advice. Follow instructions from the MDRRMO and your barangay officials."
@@ -98,7 +98,7 @@ const fmtDate = (iso: string) => {
       </ul>
     </section>
 
-    <section id="notices" class="scroll-mt-24">
+    <section id="notices" class="scroll-mt-36">
       <SectionHeading
         title="Notices and reminders"
         description="Dates and updates worth knowing. These are reminders from BetterCatarman, not official announcements."
@@ -122,7 +122,7 @@ const fmtDate = (iso: string) => {
       </ul>
     </section>
 
-    <section id="official" class="scroll-mt-24">
+    <section id="official" class="scroll-mt-36">
       <SectionHeading
         title="Official announcements"
         description="For class suspensions, power interruptions, and other official advisories, follow these channels."

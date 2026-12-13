@@ -104,7 +104,7 @@ const mapLink = `https://www.openstreetmap.org/?mlat=${loc.lat}&mlon=${loc.lng}#
       </p>
     </section>
 
-    <section v-if="here.length" id="places" class="scroll-mt-24">
+    <section v-if="here.length" id="places" class="scroll-mt-36">
       <SectionHeading
         title="Schools and health facilities"
         :description="`${here.length} in Barangay ${b.name}, as mapped on OpenStreetMap.`"
@@ -125,7 +125,7 @@ const mapLink = `https://www.openstreetmap.org/?mlat=${loc.lat}&mlon=${loc.lng}#
       </ul>
     </section>
 
-    <section v-if="brgy?.officials.length" id="officials" class="scroll-mt-24">
+    <section v-if="brgy?.officials.length" id="officials" class="scroll-mt-36">
       <SectionHeading title="Barangay officials" description="The elected and appointed officials of the barangay, as listed by the DILG." />
 
       <div class="grid gap-4 lg:grid-cols-[320px_1fr]">

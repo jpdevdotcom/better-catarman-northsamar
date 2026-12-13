@@ -70,7 +70,7 @@ const hasLiveMap = Boolean(useRuntimeConfig().public.googleMapsKey)
       </div>
     </section>
 
-    <aside class="lg:sticky lg:top-24 lg:self-start">
+    <aside class="lg:sticky lg:top-36 lg:self-start">
       <h2 class="mb-3 text-sm font-semibold">Map of Catarman</h2>
       <div class="border" :class="hasLiveMap ? 'h-[420px]' : 'p-3'">
         <SiteMap :points="points" boundaries label="Map of Catarman showing its barangays">

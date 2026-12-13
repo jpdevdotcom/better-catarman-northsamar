@@ -13,7 +13,7 @@ function update() {
   let current = flat.value[0]?.id
   for (const item of flat.value) {
     const el = document.getElementById(item.id)
-    if (el && !el.closest('[hidden]') && el.getBoundingClientRect().top <= 120) current = item.id
+    if (el && !el.closest('[hidden]') && el.getBoundingClientRect().top <= 150) current = item.id
   }
   active.value = current
 }
@@ -57,7 +57,7 @@ const open = ref(false)
     </CollapsibleContent>
   </Collapsible>
 
-  <nav :aria-label="t('Contents')" class="sticky top-24 hidden max-h-[calc(100vh-8rem)] overflow-y-auto lg:block">
+  <nav :aria-label="t('Contents')" class="sticky top-36 hidden max-h-[calc(100vh-10rem)] overflow-y-auto lg:block">
     <p class="mb-3 font-semibold">{{ t('Contents') }}</p>
     <ul class="space-y-0.5 text-sm">
       <li v-for="item in items" :key="item.id">

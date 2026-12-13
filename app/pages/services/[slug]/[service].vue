@@ -127,7 +127,7 @@ const key = (g: number, i: number) => `${g}-${i}`
     </div>
 
     <!-- Sidebar -->
-    <aside class="space-y-5 lg:sticky lg:top-24 lg:self-start">
+    <aside class="space-y-5 lg:sticky lg:top-36 lg:self-start">
       <div v-if="service!.official" class="space-y-2">
         <Button as-child size="lg" class="h-12 w-full">
           <a :href="service!.official.page" target="_blank" rel="noopener">
