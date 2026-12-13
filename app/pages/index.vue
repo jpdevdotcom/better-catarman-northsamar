@@ -192,6 +192,11 @@ const popular = popularSlugs.map(s => categories.find(c => c.slug === s)!)
     </div>
   </section>
 
+  <!-- Visit Catarman, the sister travel guide -->
+  <div class="container-page pb-14">
+    <VisitCatarman />
+  </div>
+
   <!-- Emergency -->
   <section class="container-page pb-4">
     <SectionHeading title="Emergency hotlines" description="Save these numbers before you need them." link-to="/contact" link-label="All contacts" />

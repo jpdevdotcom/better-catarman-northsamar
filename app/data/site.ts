@@ -8,6 +8,8 @@ export const site = {
   region: 'Eastern Visayas (Region VIII)',
   zip: '6400',
   officialWebsite: 'https://catarman.gov.ph',
+  /** The sister travel guide to Catarman, run by the same community. */
+  tourismWebsite: 'https://visit.bettercatarman.org',
   coordinates: { lat: 12.4994, lng: 124.6328 },
   officeHours: 'Monday to Friday, 8:00 AM – 5:00 PM',
   address: 'Municipal Hall, Catarman, Northern Samar 6400',
